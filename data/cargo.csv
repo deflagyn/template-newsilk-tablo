@@ -1,0 +1,6 @@
+ref,cargo,weight_t,priority,terminal,last_update
+CG-7701,Electronics,12.4,HIGH,T1,09:14
+CG-7702,Automotive Parts,8.9,MEDIUM,T3,09:18
+CG-7703,Industrial Machinery,26.2,HIGH,T2,09:21
+CG-7704,Pharma Supplies,4.6,CRITICAL,T4,09:24
+CG-7705,Textiles,15.1,LOW,T1,09:26

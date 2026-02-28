@@ -1,0 +1,6 @@
+id,route,mode,status,eta_min,price_usd,delta
+FL-1021,Qingdao→IstanbulSEA,SEA,BOOKING,42,1850,+2.4%
+FL-1022,Nantong→BejaiaSEA,SEA,IN_TRANSIT,68,1925,-1.1%
+FL-1023,Mumbai→SantosSEA,SEA,QUOTED,35,2104,+0.8%
+FL-1024,Dubai→JohannesburgAIR,AIR,MATCHED,19,2440,+3.2%
+FL-1025,Moscow→AlmatyRAIL,RAIL,IN_TRANSIT,52,1320,-0.4%

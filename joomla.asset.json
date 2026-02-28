@@ -1,0 +1,20 @@
+{
+  "$schema": "https://developer.joomla.org/schemas/json-schema/web_assets.json",
+  "name": "tpl_newsilk_tablo",
+  "version": "1.0.0",
+  "assets": [
+    {
+      "name": "template.newsilk_tablo.base",
+      "type": "style",
+      "uri": "css/template.css"
+    },
+    {
+      "name": "template.newsilk_tablo.base",
+      "type": "script",
+      "uri": "js/template.js",
+      "attributes": {
+        "defer": true
+      }
+    }
+  ]
+}
